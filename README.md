@@ -1,6 +1,6 @@
 # Xingyun Wu · Personal website
 
-This static site has two pages: `index.html` introduces Xingyun and shows recent highlights, and `cv.html` displays the September 2026 CV as six scrolling page images in `cv-pages/`. The source PDF is kept outside this public repository.
+This static site has two pages: `index.html` introduces Xingyun and shows recent news, and `cv.html` displays the CV posted in December 2026 as three scrolling page images in `cv-pages/`. The source PDF is kept outside this public repository.
 
 The site is published through the existing GitHub Pages workflow. The CV page has no PDF viewer or download control. As with any public website, visitors can still save content shown in their browser.
 
